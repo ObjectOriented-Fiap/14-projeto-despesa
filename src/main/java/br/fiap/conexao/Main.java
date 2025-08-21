@@ -9,13 +9,14 @@ public class Main {
     public static void main(String[] args) {
         //System.out.println(Conexao.conectar());
         CategoriaDAO dao = new CategoriaDAO();
-        //Categoria categoria = new Categoria(5L,"educação");
-        //dao.inserir(categoria);
+        Categoria categoria = new Categoria(7L,"viagem");
+        dao.inserir(categoria);
 
-        List<Categoria> lista = dao.listar();
-        for (Categoria categoria: lista){
-            System.out.println(categoria.getId() +"-->"+ categoria.getCategoria());
-        }
+//        List<Categoria> lista = dao.listar();
+//        for (Categoria categoria: lista){
+//            System.out.println(categoria.getId() +"-->"+ categoria.getCategoria());
+//        }
+
 
     }
 }
